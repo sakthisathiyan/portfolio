@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sathiyan | IT Student Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#08121f;
+color:white;
+overflow-x:hidden;
+}
+
+body::-webkit-scrollbar{
+width:10px;
+}
+
+body::-webkit-scrollbar-thumb{
+background:linear-gradient(#00c6ff,#0072ff);
+border-radius:20px;
+}
+
+section{
+padding:100px 10%;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display',serif;
+}
+
+a{
+text-decoration:none;
+color:white;
+}
+
+/*================ NAVBAR ================*/
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(16px);
+background:rgba(255,255,255,.05);
+border-bottom:1px solid rgba(255,255,255,.1);
+z-index:999;
+}
+
+.logo{
+font-size:34px;
+font-weight:bold;
+letter-spacing:2px;
+background:linear-gradient(to right,#00d4ff,#6c63ff,#ff00cc);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav a{
+margin-left:25px;
+font-weight:500;
+transition:.4s;
+position:relative;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+nav a::after{
+content:'';
+position:absolute;
+bottom:-6px;
+left:0;
+width:0%;
+height:2px;
+background:#00d4ff;
+transition:.4s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/*================ HERO ================*/
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:100vh;
+background:
+linear-gradient(rgba(8,18,31,.88),rgba(8,18,31,.88)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero-text{
+width:55%;
+}
+
+.hero-text h3{
+font-size:22px;
+color:#00d4ff;
+margin-bottom:10px;
+}
+
+.hero-text h1{
+font-size:65px;
+line-height:80px;
+margin-bottom:20px;
+}
+
+.hero-text span{
+background:linear-gradient(to right,#00d4ff,#6c63ff,#ff00cc);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:34px;
+margin-bottom:35px;
+color:#d7d7d7;
+}
+
+.btn{
+display:inline-block;
+padding:15px 38px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+border-radius:50px;
+font-weight:600;
+transition:.4s;
+box-shadow:0 10px 30px rgba(0,114,255,.4);
+}
+
+.btn:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,212,255,.6);
+}
+
+.hero-image{
+width:40%;
+display:flex;
+justify-content:center;
+}
+
+.hero-image img{
+width:100%;
+border-radius:25px;
+border:4px solid rgba(255,255,255,.1);
+box-shadow:0 20px 60px rgba(0,212,255,.3);
+transition:.5s;
+}
+
+.hero-image img:hover{
+transform:scale(1.04);
+}
+
+/* Floating Circles */
+
+.circle1{
+position:absolute;
+width:300px;
+height:300px;
+border-radius:50%;
+background:#00c6ff33;
+top:100px;
+right:-100px;
+filter:blur(70px);
+}
+
+.circle2{
+position:absolute;
+width:260px;
+height:260px;
+background:#ff00cc33;
+border-radius:50%;
+bottom:-60px;
+left:-100px;
+filter:blur(70px);
+}
+
+/* Section Title */
+
+.title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.title h2{
+font-size:45px;
+background:linear-gradient(to right,#00d4ff,#6c63ff,#ff00cc);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.title p{
+color:#cfcfcf;
+margin-top:10px;
+font-size:17px;
+}
+
+/* Card Design */
+
+.card{
+background:#111d30;
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+box-shadow:0 20px 40px rgba(0,212,255,.25);
+}
+
+/* Buttons */
+
+.secondary-btn{
+padding:13px 30px;
+border:2px solid #00d4ff;
+border-radius:50px;
+margin-left:15px;
+transition:.4s;
+display:inline-block;
+}
+
+.secondary-btn:hover{
+background:#00d4ff;
+color:#08121f;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+header{
+padding:18px 6%;
+}
+
+.hero{
+flex-direction:column;
+justify-content:center;
+text-align:center;
+padding-top:120px;
+}
+
+.hero-text{
+width:100%;
+}
+
+.hero-image{
+width:90%;
+margin-top:50px;
+}
+
+.hero-text h1{
+font-size:50px;
+line-height:65px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle1"></div>
+<div class="circle2"></div>
+
+<header>
+
+<div class="logo">
+SATHIYAN
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#education">Education</a>
+
+<a href="#achievement">Achievements</a>
+
+<a href="#certification">Certifications</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>Sathiyan<br>
+
+<span>Information Technology Student</span>
+
+</h1>
+
+<p>
+
+Passionate IT student with a strong interest in Web Development,
+Artificial Intelligence, Cyber Security, Cloud Computing,
+Networking, Data Analytics, and Software Engineering.
+I enjoy creating modern digital experiences, solving real-world
+problems through technology, and continuously learning emerging
+IT innovations.
+
+</p>
+
+<a href="#about" class="btn">
+Explore Portfolio
+</a>
+
+<a href="#contact" class="secondary-btn">
+Contact Me
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<div class="title">
+<h2>About Me</h2>
+<p>Passionate about technology, innovation, and continuous learning.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:center;">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:20px;box-shadow:0 20px 40px rgba(0,212,255,.3);">
+
+</div>
+
+<div class="card">
+
+<h2 style="margin-bottom:20px;color:#00d4ff;">
+Who Am I?
+</h2>
+
+<p style="line-height:34px;color:#d6d6d6;">
+
+Hello! I'm <b>Sathiyan</b>, an enthusiastic Information Technology student with a strong passion for developing innovative software solutions. I enjoy building responsive websites, learning new programming languages, and exploring emerging technologies.
+
+<br><br>
+
+My areas of interest include Web Development, Artificial Intelligence, Cyber Security, Cloud Computing, Data Analytics, Networking, Software Engineering, and Mobile Application Development.
+
+<br><br>
+
+I believe that technology has the power to solve real-world problems. My goal is to become a skilled Full Stack Developer while continuously improving my technical knowledge and contributing to impactful projects.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills">
+
+<div class="title">
+<h2>Technical Skills</h2>
+<p>Technologies that I continuously learn and improve.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:30px;">
+
+<div class="card">
+
+<h3>HTML5</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:95%;height:100%;background:linear-gradient(to right,#00c6ff,#0072ff);border-radius:20px;"></div>
+</div>
+
+<br>
+
+<h3>CSS3</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:90%;height:100%;background:linear-gradient(to right,#6c63ff,#00c6ff);border-radius:20px;"></div>
+</div>
+
+<br>
+
+<h3>JavaScript</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:85%;height:100%;background:linear-gradient(to right,#ff00cc,#6c63ff);border-radius:20px;"></div>
+</div>
+
+<br>
+
+<h3>Java</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:90%;height:100%;background:linear-gradient(to right,#00d4ff,#00ff88);border-radius:20px;"></div>
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Python</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:88%;height:100%;background:linear-gradient(to right,#00ffcc,#0072ff);border-radius:20px;"></div>
+</div>
+
+<br>
+
+<h3>SQL</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:85%;height:100%;background:linear-gradient(to right,#ff9800,#ff00cc);border-radius:20px;"></div>
+</div>
+
+<br>
+
+<h3>Cloud Computing</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:80%;height:100%;background:linear-gradient(to right,#00d4ff,#00ff88);border-radius:20px;"></div>
+</div>
+
+<br>
+
+<h3>Cyber Security</h3>
+
+<div style="height:12px;background:#222;border-radius:20px;margin-top:15px;">
+<div style="width:78%;height:100%;background:linear-gradient(to right,#6c63ff,#ff00cc);border-radius:20px;"></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+<div class="title">
+<h2>Featured Projects</h2>
+<p>Academic and personal IT projects.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px;">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">Student Management System</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#cfcfcf;">
+
+Developed a web-based Student Management System using HTML, CSS, JavaScript, Java, and MySQL to manage student records efficiently.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">AI Chat Assistant</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#cfcfcf;">
+
+Designed an intelligent chatbot capable of answering user queries using Natural Language Processing concepts.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">Cyber Security Dashboard</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#cfcfcf;">
+
+Built a dashboard to monitor cyber threats, network activity, and security alerts using modern web technologies.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">Cloud Storage Portal</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#cfcfcf;">
+
+Created a secure cloud-based file management portal with user authentication and cloud integration concepts.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">Portfolio Website</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#cfcfcf;">
+
+Designed a responsive personal portfolio with modern UI, animations, gradient effects, and interactive components.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">Network Monitoring Tool</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#cfcfcf;">
+
+Developed a monitoring application to visualize network performance and detect connectivity issues.
+
+</p>
+
+</div>
+
+</div>
+
+</section><!-- ================= EDUCATION ================= -->
+
+<section id="education">
+
+<div class="title">
+<h2>Education</h2>
+<p>My academic journey in Information Technology.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:30px;">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f0?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;color:#00d4ff;">
+Bachelor of Information Technology
+</h3>
+
+<p style="line-height:30px;color:#d8d8d8;margin-top:15px;">
+
+Currently pursuing a Bachelor's degree in Information Technology with a strong academic foundation in programming, networking, database systems, cloud computing, cybersecurity, software engineering, and artificial intelligence.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;color:#00d4ff;">
+Continuous Learning
+</h3>
+
+<p style="line-height:30px;color:#d8d8d8;margin-top:15px;">
+
+Along with my university education, I continuously improve my technical knowledge through online courses, coding practice, technical workshops, hackathons, seminars, and personal software development projects.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievement">
+
+<div class="title">
+<h2>Achievements</h2>
+<p>Highlights of my technical journey.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+🏆 Academic Excellence
+</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#d6d6d6;">
+
+Maintained consistent academic performance while actively participating in practical software development and IT laboratory activities.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+💻 Web Development
+</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#d6d6d6;">
+
+Successfully designed multiple responsive websites using HTML5, CSS3, JavaScript, Bootstrap, and modern UI principles.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+🚀 Project Development
+</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#d6d6d6;">
+
+Developed several academic projects including portfolio websites, management systems, AI-based applications, and cloud-based solutions.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+🌍 Technology Enthusiast
+</h3>
+
+<p style="margin-top:15px;line-height:30px;color:#d6d6d6;">
+
+Continuously learning Artificial Intelligence, Cyber Security, Machine Learning, Networking, Data Analytics, and Cloud Technologies.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section id="certification">
+
+<div class="title">
+<h2>Certifications</h2>
+<p>Professional learning and technical certifications.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+HTML & CSS
+</h3>
+
+<p style="margin-top:15px;color:#d7d7d7;line-height:30px;">
+
+Completed a professional course covering modern HTML5, CSS3, responsive web design, Flexbox, Grid, animations, and UI development.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+Java Programming
+</h3>
+
+<p style="margin-top:15px;color:#d7d7d7;line-height:30px;">
+
+Completed Java programming covering OOP, collections, exception handling, JDBC, file handling, and application development.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+Cyber Security
+</h3>
+
+<p style="margin-top:15px;color:#d7d7d7;line-height:30px;">
+
+Completed introductory cybersecurity training including ethical hacking concepts, digital safety, secure networking, and cyber awareness.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:15px;">
+
+<h3 style="margin-top:20px;">
+Cloud Computing
+</h3>
+
+<p style="margin-top:15px;color:#d7d7d7;line-height:30px;">
+
+Studied cloud concepts including virtualization, cloud storage, cloud deployment models, and cloud security fundamentals.
+
+</p>
+
+</div>
+
+</div>
+
+</section><!-- ================= TECHNICAL EXPERTISE ================= -->
+
+<section id="expertise">
+
+<div class="title">
+<h2>Technical Expertise</h2>
+<p>Areas of knowledge and technologies I enjoy exploring.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;">
+
+<div class="card">
+<h3>🌐 Web Development</h3>
+<p style="margin-top:15px;line-height:30px;color:#d8d8d8;">
+HTML5, CSS3, JavaScript, Responsive Design, UI/UX Principles, Bootstrap and modern web interfaces.
+</p>
+</div>
+
+<div class="card">
+<h3>☕ Programming</h3>
+<p style="margin-top:15px;line-height:30px;color:#d8d8d8;">
+Java, Python, C Programming, Object-Oriented Programming, Data Structures and Algorithms.
+</p>
+</div>
+
+<div class="card">
+<h3>🗄 Database</h3>
+<p style="margin-top:15px;line-height:30px;color:#d8d8d8;">
+MySQL, SQL Queries, Database Design, Data Management and Optimization.
+</p>
+</div>
+
+<div class="card">
+<h3>☁ Cloud Computing</h3>
+<p style="margin-top:15px;line-height:30px;color:#d8d8d8;">
+Cloud Fundamentals, Storage, Virtualization, Deployment Models and Cloud Security.
+</p>
+</div>
+
+<div class="card">
+<h3>🔒 Cyber Security</h3>
+<p style="margin-top:15px;line-height:30px;color:#d8d8d8;">
+Network Security, Ethical Hacking Basics, Secure Coding and Digital Safety.
+</p>
+</div>
+
+<div class="card">
+<h3>🤖 Artificial Intelligence</h3>
+<p style="margin-top:15px;line-height:30px;color:#d8d8d8;">
+Machine Learning Concepts, AI Tools, NLP Basics and Intelligent Systems.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= INTERNSHIP ================= -->
+
+<section id="internship">
+
+<div class="title">
+<h2>Internship & Training</h2>
+<p>Hands-on experience and practical learning.</p>
+</div>
+
+<div class="card">
+
+<h3 style="color:#00d4ff;">Future Internship Goal</h3>
+
+<p style="margin-top:20px;line-height:34px;color:#d7d7d7;">
+
+I am actively looking for internship opportunities in Software Development,
+Full Stack Development, Artificial Intelligence, Cyber Security,
+Cloud Computing and Data Analytics.
+
+My objective is to apply my academic knowledge to real-world software projects,
+improve my technical expertise and work collaboratively with experienced
+IT professionals.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<div class="title">
+<h2>Contact Me</h2>
+<p>Let's connect and build something amazing together.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:30px;">
+
+<div class="card">
+
+<h3 style="color:#00d4ff;">Contact Information</h3>
+
+<p style="margin-top:20px;line-height:34px;">
+📧 Email : sathiyan@example.com
+</p>
+
+<p style="line-height:34px;">
+📱 Mobile : +91 XXXXX XXXXX
+</p>
+
+<p style="line-height:34px;">
+📍 Tamil Nadu, India
+</p>
+
+<p style="line-height:34px;">
+💼 Career Goal : Full Stack Developer | Software Engineer | AI Engineer
+</p>
+
+</div>
+
+<div class="card">
+
+<h3 style="color:#00d4ff;">Professional Objective</h3>
+
+<p style="margin-top:20px;line-height:34px;color:#d7d7d7;">
+
+I am passionate about learning modern technologies and developing innovative
+software solutions that improve people's lives. My aim is to contribute to
+the IT industry through creativity, teamwork, continuous learning and
+problem-solving skills.
+
+</p>
+
+<a href="#home" class="btn" style="margin-top:25px;display:inline-block;">
+Back to Top
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer style="background:#06101b;padding:50px 10%;text-align:center;border-top:1px solid rgba(255,255,255,.08);">
+
+<h2 style="font-family:'Playfair Display',serif;background:linear-gradient(to right,#00d4ff,#6c63ff,#ff00cc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">
+SATHIYAN
+</h2>
+
+<p style="margin-top:20px;color:#cfcfcf;line-height:32px;max-width:750px;margin-left:auto;margin-right:auto;">
+
+Thank you for visiting my portfolio. I am always excited to learn new
+technologies, collaborate on innovative projects and contribute to the
+future of Information Technology.
+
+</p>
+
+<div style="margin-top:30px;font-size:30px;letter-spacing:15px;">
+
+<a href="#">🌐</a>
+
+<a href="#">💼</a>
+
+<a href="#">📘</a>
+
+<a href="#">📷</a>
+
+<a href="#">📧</a>
+
+</div>
+
+<p style="margin-top:35px;color:#888;">
+© 2026 Sathiyan | Information Technology Student Portfolio
+</p>
+
+</footer>
+
+</body>
+</html>
